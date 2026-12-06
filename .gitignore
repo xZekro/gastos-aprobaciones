@@ -1,0 +1,12 @@
+node_modules/
+.svelte-kit/
+build/
+test-results/
+playwright-report/
+.env
+api/log/
+api/tmp/
+api/config/master.key
+api/config/*.key
+api/storage/
+api/.env*
