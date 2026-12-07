@@ -33,6 +33,7 @@ En modo demo, el botón «Simular compra» crea una compra de tarjeta ficticia.
 ```bash
 cd api && bundle exec rspec          # 86 ejemplos
 cd web && npm run check && npm test  # tipos + unitarias
+cd web && npm run storybook        # catálogo de componentes (:6006)
 cd web && npx playwright test        # e2e (requiere api y web corriendo)
 ```
 

@@ -10,3 +10,4 @@ api/config/master.key
 api/config/*.key
 api/storage/
 api/.env*
+storybook-static/
